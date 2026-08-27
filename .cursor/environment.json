@@ -1,0 +1,16 @@
+{
+  "name": "fun - static demos",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0",
+      "description": "Serves the static HTML/JS demos over HTTP. Open http://localhost:8000/ for the index page, or http://localhost:8000/<folder>/ (e.g. /23/ for Tetris) for an individual demo."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8000
+    }
+  ]
+}
